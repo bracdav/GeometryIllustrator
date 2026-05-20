@@ -15,10 +15,20 @@ struct DataCircle :DataObject
 	double diameter = 0.0;
 };
 
+struct DataSphere : DataCircle 
+{
+	//for now gets everything needed from DataCircle
+};
+
 struct DataSquare :DataObject
 {
 	Point3D offset;
 	double sideLength = 0.0;
+};
+
+struct DataCube 
+{
+	//for now gets everything from needed from DataSquare
 };
 
 struct DataGroup : DataObject
