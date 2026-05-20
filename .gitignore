@@ -1,0 +1,24 @@
+# Visual Studio temporäre Ordner und Build-Ausgaben
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+# Der riesige VS-IntelliSense Cache
+.vs/
+
+# Compiler-Ausgaben
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Lokale VS-Nutzerdaten
+*.user
+*.suo
+*.db
+*.opendb
