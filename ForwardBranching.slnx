@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ForwardBranching/ForwardBranching.vcxproj" Id="a78c3e5e-f52a-4f29-9e74-176113090ace" />
+</Solution>
