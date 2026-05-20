@@ -7,16 +7,16 @@
 
 struct DataCircle;
 struct DataSquare;
+struct DataGroup;
 
 class ObjectCircle;
 class ObjectSquare;
+//class ObjectGroup;
 
 class Object
 {
 public:
-	Object(DataCircle data);
-	Object(DataSquare data);
-	Object(std::vector<std::shared_ptr<Object>> ptrVectorData);
+	Object(DataGroup ptrVectorData);
 	Object() = default;
 
 	void virtual CalculateGeometryEntities();
@@ -27,6 +27,10 @@ public:
 
 protected:
 	std::shared_ptr<Object> forwardPtr;
-
 	std::string header;
+
+	Object(DataCircle data);
+	Object(DataSquare data);
+
+	friend class ObjectGroup;
 };

@@ -2,6 +2,7 @@
 #include "TemplateObjects.h"
 #include "ObjectSquare.h" 
 #include "ObjectCircle.h"
+#include "ObjectGroup.h"
 #include <memory>
 #include <vector>
 
@@ -15,12 +16,9 @@ Object::Object(DataSquare data)
     forwardPtr = std::make_shared<ObjectSquare>(data);
 }
 
-Object::Object(std::vector<std::shared_ptr<Object>> ptrVectorData)
+Object::Object(DataGroup data)
 {
-    for (auto const ptr : ptrVectorData) 
-    {
-        forwardPtr = std::make_shared<ObjectSquare>(&ptr);
-    }
+    forwardPtr = std::make_shared<ObjectGroup>(data);
 }
 
 void Object::CreateHeader() 

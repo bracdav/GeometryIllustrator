@@ -1,21 +1,31 @@
 #pragma once
+#include <memory>
+#include <vector>
 #include "GeomUtils.h"
 
 struct DataObject
 {
-	Point3D offset;
-
-	Point3D viewOrigin;
-	Point3D viewDirection;
+	static Point3D viewOrigin;
+	static Point3D viewDirection;
 };
 
 struct DataCircle :DataObject
 {
+	Point3D offset;
 	double diameter = 0.0;
 };
 
 struct DataSquare :DataObject
 {
+	Point3D offset;
 	double sideLength = 0.0;
 };
 
+struct DataGroup : DataObject
+{
+	std::vector<std::shared_ptr<Object>> members;
+
+	DataGroup() = default;
+
+	DataGroup(std::initializer_list<std::shared_ptr<Object>> list) : members(list) {}
+};
