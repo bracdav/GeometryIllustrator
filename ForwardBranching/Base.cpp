@@ -1,13 +1,13 @@
-#include "Base.h"
+#include "Object.h"
 #include "DerivedA.h"
 #include "DerivedB.h"
 
 
-Base::Base(DataA data)
+Object::Object(DataA data)
 {
 	forwardPtr = std::make_shared<DerivedA>(data);
 }
-Base::Base(DataB data)
+Object::Object(DataB data)
 {
 	forwardPtr = std::make_shared<DerivedB>(data);
 }

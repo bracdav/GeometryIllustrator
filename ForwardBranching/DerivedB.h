@@ -1,8 +1,8 @@
 #pragma once
-#include "Base.h"
+#include "Object.h"
 
 
-class DerivedB : public Base
+class DerivedB : public Object
 {
 public:
 	DerivedB(DataB data) { std::cout << "Now we are in DerivedB!" << std::endl; }

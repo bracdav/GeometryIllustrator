@@ -5,11 +5,6 @@
 class DerivedA;
 class DerivedB;
 
-struct DataSuper 
-{
-
-};
-
 struct DataA
 {
 
@@ -22,13 +17,13 @@ struct DataB
 
 
 
-class Base
+class Object
 {
 public:
-	Base(DataA data);
-	Base(DataB data);
+	Object(DataA data);
+	Object(DataB data);
 
 protected:
-	Base() = default;
-	std::shared_ptr<Base> forwardPtr;
+	Object() = default;
+	std::shared_ptr<Object> forwardPtr;
 };

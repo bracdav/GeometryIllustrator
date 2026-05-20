@@ -3,16 +3,27 @@
   "WorkspaceRootPath": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Object.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\Object.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\ForwardBranching.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\ForwardBranching.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\PROGRAM FILES\\MICROSOFT VISUAL STUDIO\\18\\COMMUNITY\\VC\\TOOLS\\MSVC\\14.51.36231\\INCLUDE\\MEMORY||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\DerivedB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\DerivedA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\Base.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -21,10 +32,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\DerivedA.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A78C3E5E-F52A-4F29-9E74-176113090ACE}|ForwardBranching\\ForwardBranching.vcxproj|solutionrelative:ForwardBranching\\Base.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,11 +41,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "memory",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\memory",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\memory",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\memory",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\include\\memory",
+              "ViewState": "AgIAAFcGAAAAAAAAAADgv20GAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-20T05:09:28.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DerivedB.cpp",
+              "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.cpp",
+              "RelativeDocumentMoniker": "ForwardBranching\\DerivedB.cpp",
+              "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.cpp",
+              "RelativeToolTip": "ForwardBranching\\DerivedB.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-20T05:07:12.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "DerivedA.cpp",
               "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedA.cpp",
               "RelativeDocumentMoniker": "ForwardBranching\\DerivedA.cpp",
@@ -51,28 +84,29 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "DerivedA.h",
               "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedA.h",
               "RelativeDocumentMoniker": "ForwardBranching\\DerivedA.h",
               "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedA.h",
               "RelativeToolTip": "ForwardBranching\\DerivedA.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-05-19T13:34:15.637Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "DerivedB.h",
               "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.h",
               "RelativeDocumentMoniker": "ForwardBranching\\DerivedB.h",
               "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\DerivedB.h",
               "RelativeToolTip": "ForwardBranching\\DerivedB.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-19T13:35:06.095Z"
+              "WhenOpened": "2026-05-19T13:35:06.095Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -82,25 +116,27 @@
               "RelativeDocumentMoniker": "ForwardBranching\\Base.cpp",
               "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.cpp",
               "RelativeToolTip": "ForwardBranching\\Base.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-05-19T13:33:51.353Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Base.h",
-              "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.h",
-              "RelativeDocumentMoniker": "ForwardBranching\\Base.h",
-              "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Base.h",
-              "RelativeToolTip": "ForwardBranching\\Base.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-05-19T13:33:23.056Z"
+              "WhenOpened": "2026-05-19T13:33:51.353Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Object.h",
+              "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Object.h",
+              "RelativeDocumentMoniker": "ForwardBranching\\Object.h",
+              "ToolTip": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\Object.h",
+              "RelativeToolTip": "ForwardBranching\\Object.h",
+              "ViewState": "AgIAAAUAAAAAAAAAAADgvxwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T13:33:23.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "ForwardBranching.cpp",
               "DocumentMoniker": "C:\\Users\\david\\Documents\\git\\ForwardBranching\\ForwardBranching\\ForwardBranching.cpp",
               "RelativeDocumentMoniker": "ForwardBranching\\ForwardBranching.cpp",

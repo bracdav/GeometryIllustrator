@@ -5,10 +5,10 @@
 
 #include <memory>
 
-#include "Base.h"
+#include "Object.h"
 
 int main()
 {
     DataA data;
-    std::shared_ptr<Base> ptr = std::make_shared<Base>(data);
+    std::shared_ptr<Object> ptr = std::make_shared<Object>(data);
 }
