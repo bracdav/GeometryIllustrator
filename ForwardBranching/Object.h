@@ -2,15 +2,15 @@
 #include <iostream>
 #include <memory>
 
-class DerivedA;
-class DerivedB;
+class ObjectCircle;
+class ObjectSquare;
 
-struct DataA
+struct DataCircle
 {
 
 };
 
-struct DataB
+struct DataSquare
 {
 
 };
@@ -20,8 +20,8 @@ struct DataB
 class Object
 {
 public:
-	Object(DataA data);
-	Object(DataB data);
+	Object(DataCircle data);
+	Object(DataSquare data);
 
 protected:
 	Object() = default;

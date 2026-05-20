@@ -1,13 +1,13 @@
 #include "Object.h"
-#include "DerivedA.h"
-#include "DerivedB.h"
+#include "ObjectCircle.h"
+#include "ObjectSquare.h"
 
 
-Object::Object(DataA data)
+Object::Object(DataCircle data)
 {
-	forwardPtr = std::make_shared<DerivedA>(data);
+	forwardPtr = std::make_shared<ObjectCircle>(data);
 }
-Object::Object(DataB data)
+Object::Object(DataSquare data)
 {
-	forwardPtr = std::make_shared<DerivedB>(data);
+	forwardPtr = std::make_shared<ObjectSquare>(data);
 }

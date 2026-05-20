@@ -9,6 +9,6 @@
 
 int main()
 {
-    DataA data;
+    DataSquare data;
     std::shared_ptr<Object> ptr = std::make_shared<Object>(data);
 }

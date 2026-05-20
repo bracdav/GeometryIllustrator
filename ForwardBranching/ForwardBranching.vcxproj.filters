@@ -21,7 +21,7 @@
     <ClCompile Include="Base.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
-    <ClCompile Include="DerivedA.cpp">
+    <ClCompile Include="ObjectCircle.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
     <ClCompile Include="DerivedB.cpp">
@@ -32,10 +32,10 @@
     <ClInclude Include="Object.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="DerivedA.h">
+    <ClInclude Include="ObjectCircle.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
-    <ClInclude Include="DerivedB.h">
+    <ClInclude Include="ObjectSquare.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
   </ItemGroup>

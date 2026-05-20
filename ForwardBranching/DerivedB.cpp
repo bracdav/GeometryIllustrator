@@ -1,1 +1,1 @@
-#include "DerivedB.h"
+#include "ObjectSquare.h"

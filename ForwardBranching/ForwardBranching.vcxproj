@@ -140,14 +140,14 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Base.cpp" />
-    <ClCompile Include="DerivedA.cpp" />
+    <ClCompile Include="ObjectCircle.cpp" />
     <ClCompile Include="DerivedB.cpp" />
     <ClCompile Include="ForwardBranching.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Object.h" />
-    <ClInclude Include="DerivedA.h" />
-    <ClInclude Include="DerivedB.h" />
+    <ClInclude Include="ObjectCircle.h" />
+    <ClInclude Include="ObjectSquare.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
