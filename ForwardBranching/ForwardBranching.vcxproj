@@ -140,8 +140,10 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="GeomUtils.cpp" />
+    <ClCompile Include="InputData.cpp" />
     <ClCompile Include="Object.cpp" />
     <ClCompile Include="ObjectCircle.cpp" />
+    <ClCompile Include="ObjectCube.cpp" />
     <ClCompile Include="ObjectGroup.cpp" />
     <ClCompile Include="ObjectSphere.cpp" />
     <ClCompile Include="ObjectSquare.cpp" />
@@ -149,8 +151,10 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GeomUtils.h" />
+    <ClInclude Include="InputData.h" />
     <ClInclude Include="Object.h" />
     <ClInclude Include="ObjectCircle.h" />
+    <ClInclude Include="ObjectCube.h" />
     <ClInclude Include="ObjectGroup.h" />
     <ClInclude Include="ObjectSphere.h" />
     <ClInclude Include="ObjectSquare.h" />

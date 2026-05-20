@@ -42,6 +42,12 @@
     <ClCompile Include="ObjectSquare.cpp">
       <Filter>Quelldateien\Geometries</Filter>
     </ClCompile>
+    <ClCompile Include="ObjectCube.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="InputData.cpp">
+      <Filter>Quelldateien</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Object.h">
@@ -64,6 +70,12 @@
     </ClInclude>
     <ClInclude Include="ObjectSquare.h">
       <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectCube.h">
+      <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="InputData.h">
+      <Filter>Headerdateien</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

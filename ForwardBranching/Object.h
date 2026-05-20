@@ -7,11 +7,13 @@
 
 struct DataCircle;
 struct DataSquare;
+struct DataCube;
 struct DataSphere;
 struct DataGroup;
 
 class ObjectCircle;
 class ObjectSquare;
+class ObjectCube;
 class ObjectSphere;
 
 class Object
@@ -30,8 +32,12 @@ protected:
 	std::shared_ptr<Object> forwardPtr;
 	std::string header;
 
-	Object(DataCircle data);
+
+	//Geometries
 	Object(DataSquare data);
+	Object(DataCube data);
+
+	Object(DataCircle data);
 	Object(DataSphere data);
 
 	friend class ObjectGroup;

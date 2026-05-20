@@ -2,6 +2,7 @@
 #include <memory>
 #include <vector>
 #include "GeomUtils.h"
+#include "Object.h"
 
 struct DataObject
 {
@@ -26,7 +27,7 @@ struct DataSquare :DataObject
 	double sideLength = 0.0;
 };
 
-struct DataCube 
+struct DataCube : DataSquare
 {
 	//for now gets everything from needed from DataSquare
 };

@@ -9,5 +9,5 @@ void ObjectSphere::CalculateGeometryEntities()
 
 std::string ObjectSphere::CreateReport()
 {
-	return "Circle," + std::to_string(data.diameter) + ", 0.0" + ", " + std::to_string(area) + "," + std::to_string(volume) + "\n";
+	return "Sphere," + std::to_string(data.diameter) + ", 0.0" + ", " + std::to_string(area) + "," + std::to_string(volume) + "\n";
 }

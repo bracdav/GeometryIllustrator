@@ -1,20 +1,31 @@
 #include "Object.h"
 #include "TemplateObjects.h"
-#include "ObjectSquare.h" 
+
+#include "ObjectSquare.h"
+#include "ObjectCube.h"
+
 #include "ObjectCircle.h"
 #include "ObjectSphere.h"
+
 #include "ObjectGroup.h"
+
 #include <memory>
 #include <vector>
-
-Object::Object(DataCircle data)
-{
-    forwardPtr = std::make_shared<ObjectCircle>(data);
-}
 
 Object::Object(DataSquare data)
 {
     forwardPtr = std::make_shared<ObjectSquare>(data);
+}
+
+Object::Object(DataCube data)
+{
+    forwardPtr = std::make_shared<ObjectCube>(data);
+}
+
+
+Object::Object(DataCircle data)
+{
+    forwardPtr = std::make_shared<ObjectCircle>(data);
 }
 
 Object::Object(DataSphere data)
