@@ -11,8 +11,15 @@
 
 int main()
 {
-    DataSquare data;
-    data.sideLength = 5.0;
+    DataCircle data;
+    data.diameter = 5.0;
 
     std::shared_ptr<Object> ptr = std::make_shared<Object>(data);
+
+    ptr->CalculateGeometryEntities();
+    ptr->CreateHeader();
+
+    auto const report = ptr->GetHeader() + ptr->CreateReport();
+
+    std::cout << report << std::endl;
 }

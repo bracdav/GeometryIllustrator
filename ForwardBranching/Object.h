@@ -3,6 +3,7 @@
 #include <memory>
 #include "GeomUtils.h"
 #include <string>
+#include <vector>
 
 struct DataCircle;
 struct DataSquare;
@@ -15,6 +16,7 @@ class Object
 public:
 	Object(DataCircle data);
 	Object(DataSquare data);
+	Object(std::vector<std::shared_ptr<Object>> ptrVectorData);
 	Object() = default;
 
 	void virtual CalculateGeometryEntities();

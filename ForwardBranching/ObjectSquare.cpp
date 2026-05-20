@@ -9,5 +9,5 @@ void ObjectSquare::CalculateGeometryEntities()
 
 std::string ObjectSquare::CreateReport() 
 {
-	return "square,";
+	return "Square," + std::to_string(data.sideLength) + ", " + std::to_string(circumference) + ", " + std::to_string(area) + ", 0\n";
 }

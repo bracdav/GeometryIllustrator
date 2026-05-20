@@ -9,5 +9,5 @@ void ObjectCircle::CalculateGeometryEntities()
 
 std::string ObjectCircle::CreateReport() 
 {
-	return "Circle,";
+	return "Circle," + std::to_string(data.diameter) + ", " + std::to_string(circumference) + ", " + std::to_string(area) + ", 0\n";
 }

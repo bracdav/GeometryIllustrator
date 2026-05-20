@@ -142,6 +142,7 @@
     <ClCompile Include="GeomUtils.cpp" />
     <ClCompile Include="Object.cpp" />
     <ClCompile Include="ObjectCircle.cpp" />
+    <ClCompile Include="ObjectGroup.cpp" />
     <ClCompile Include="ObjectSquare.cpp" />
     <ClCompile Include="ForwardBranching.cpp" />
   </ItemGroup>
@@ -149,6 +150,7 @@
     <ClInclude Include="GeomUtils.h" />
     <ClInclude Include="Object.h" />
     <ClInclude Include="ObjectCircle.h" />
+    <ClInclude Include="ObjectGroup.h" />
     <ClInclude Include="ObjectSquare.h" />
     <ClInclude Include="TemplateObjects.h" />
   </ItemGroup>
