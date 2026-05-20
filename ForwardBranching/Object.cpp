@@ -2,6 +2,7 @@
 #include "TemplateObjects.h"
 #include "ObjectSquare.h" 
 #include "ObjectCircle.h"
+#include "ObjectSphere.h"
 #include "ObjectGroup.h"
 #include <memory>
 #include <vector>
@@ -14,6 +15,11 @@ Object::Object(DataCircle data)
 Object::Object(DataSquare data)
 {
     forwardPtr = std::make_shared<ObjectSquare>(data);
+}
+
+Object::Object(DataSphere data)
+{
+    forwardPtr = std::make_shared<ObjectSphere>(data);
 }
 
 Object::Object(DataGroup data)

@@ -7,11 +7,12 @@
 
 struct DataCircle;
 struct DataSquare;
+struct DataSphere;
 struct DataGroup;
 
 class ObjectCircle;
 class ObjectSquare;
-//class ObjectGroup;
+class ObjectSphere;
 
 class Object
 {
@@ -31,6 +32,7 @@ protected:
 
 	Object(DataCircle data);
 	Object(DataSquare data);
+	Object(DataSphere data);
 
 	friend class ObjectGroup;
 };

@@ -1,0 +1,20 @@
+#pragma once
+#include "Object.h"
+#include "TemplateObjects.h"
+
+
+class ObjectSphere : public Object
+{
+public:
+	ObjectSphere(DataCircle d) :data(d) {}
+
+	void CalculateGeometryEntities() override;
+	std::string CreateReport() override;
+
+private:
+	DataSphere data;
+
+	double area = 0.0;
+	double volume = 0.0;
+};
+

@@ -13,15 +13,15 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Headerdateien\Geometries">
+      <UniqueIdentifier>{450ad6c3-220f-4b3a-805d-d44e57898847}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Geometries">
+      <UniqueIdentifier>{95705f3c-37ca-4daa-ac61-9b25f6168628}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="ForwardBranching.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="ObjectCircle.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="ObjectSquare.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
     <ClCompile Include="GeomUtils.cpp">
@@ -33,15 +33,18 @@
     <ClCompile Include="ObjectGroup.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
+    <ClCompile Include="ObjectCircle.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectSphere.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectSquare.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Object.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="ObjectCircle.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="ObjectSquare.h">
       <Filter>Headerdateien</Filter>
     </ClInclude>
     <ClInclude Include="GeomUtils.h">
@@ -52,6 +55,15 @@
     </ClInclude>
     <ClInclude Include="ObjectGroup.h">
       <Filter>Headerdateien</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectCircle.h">
+      <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectSphere.h">
+      <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectSquare.h">
+      <Filter>Headerdateien\Geometries</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
