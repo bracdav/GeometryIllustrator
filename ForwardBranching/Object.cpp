@@ -12,28 +12,28 @@
 #include <memory>
 #include <vector>
 
-Object::Object(DataSquare data)
+Object::Object(DataSquare const& data)
 {
     forwardPtr = std::make_shared<ObjectSquare>(data);
 }
 
-Object::Object(DataCube data)
+Object::Object(DataCube const& data)
 {
     forwardPtr = std::make_shared<ObjectCube>(data);
 }
 
 
-Object::Object(DataCircle data)
+Object::Object(DataCircle const& data)
 {
     forwardPtr = std::make_shared<ObjectCircle>(data);
 }
 
-Object::Object(DataSphere data)
+Object::Object(DataSphere const& data)
 {
     forwardPtr = std::make_shared<ObjectSphere>(data);
 }
 
-Object::Object(DataGroup data)
+Object::Object(DataGroup const& data)
 {
     forwardPtr = std::make_shared<ObjectGroup>(data);
 }

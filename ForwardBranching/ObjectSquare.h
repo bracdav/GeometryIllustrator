@@ -6,7 +6,7 @@
 class ObjectSquare : public Object
 {
 public:
-	ObjectSquare(DataSquare d) : data(d) {}
+	ObjectSquare(DataSquare const& d) : data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;

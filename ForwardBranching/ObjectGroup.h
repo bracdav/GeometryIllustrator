@@ -8,7 +8,7 @@
 class ObjectGroup : public Object
 {
 public:
-	ObjectGroup(DataGroup d) : data(d) {}
+	ObjectGroup(DataGroup const& d) : data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;

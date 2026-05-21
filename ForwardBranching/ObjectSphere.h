@@ -6,7 +6,7 @@
 class ObjectSphere : public Object
 {
 public:
-	ObjectSphere(DataSphere d) :data(d) {}
+	ObjectSphere(DataSphere const& d) :data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;

@@ -6,7 +6,7 @@ class InputData
 public:
 	InputData();
 
-	DataGroup getData() 
+	DataGroup getData()  const
 	{
 		return data;
 	}

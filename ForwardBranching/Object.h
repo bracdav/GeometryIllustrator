@@ -19,14 +19,14 @@ class ObjectSphere;
 class Object
 {
 public:
-	Object(DataGroup ptrVectorData);
+	Object(DataGroup const& ptrVectorData);
 	Object() = default;
 
 	void virtual CalculateGeometryEntities();
 	std::string virtual CreateReport();
 	
 	void CreateHeader();
-	std::string GetHeader() { return header; }
+	std::string GetHeader() const { return header; }
 
 protected:
 	std::shared_ptr<Object> forwardPtr;
@@ -34,11 +34,11 @@ protected:
 
 
 	//Geometries
-	Object(DataSquare data);
-	Object(DataCube data);
+	Object(DataSquare const& data);
+	Object(DataCube const& data);
 
-	Object(DataCircle data);
-	Object(DataSphere data);
+	Object(DataCircle const& data);
+	Object(DataSphere const& data);
 
 	friend class ObjectGroup;
 };

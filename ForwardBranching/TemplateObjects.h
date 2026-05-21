@@ -38,5 +38,5 @@ struct DataGroup : DataObject
 
 	DataGroup() = default;
 
-	DataGroup(std::initializer_list<std::shared_ptr<Object>> list) : members(list) {}
+	DataGroup(std::initializer_list<std::shared_ptr<Object>> const& list) : members(list) {}
 };

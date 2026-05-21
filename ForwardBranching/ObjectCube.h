@@ -5,7 +5,7 @@
 class ObjectCube : public Object
 {
 public:
-	ObjectCube(DataCube d) : data(d) {}
+	ObjectCube(DataCube const& d) : data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;

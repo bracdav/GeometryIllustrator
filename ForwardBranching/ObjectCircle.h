@@ -6,7 +6,7 @@
 class ObjectCircle : public Object
 {
 public:
-	ObjectCircle(DataCircle d) :data(d) {}
+	ObjectCircle(DataCircle const& d) :data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;
