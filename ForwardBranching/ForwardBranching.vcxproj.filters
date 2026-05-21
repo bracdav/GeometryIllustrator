@@ -19,18 +19,21 @@
     <Filter Include="Quelldateien\Geometries">
       <UniqueIdentifier>{95705f3c-37ca-4daa-ac61-9b25f6168628}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Headerdateien\Common">
+      <UniqueIdentifier>{d15b6934-32d2-481d-80f6-2e3ef672be8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Common">
+      <UniqueIdentifier>{a64b2610-07ee-4fea-9056-4fcb6aceb1f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Headerdateien\Utils">
+      <UniqueIdentifier>{cf1fa0de-c36f-40e5-adf4-9bc8b34b8d00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Utils">
+      <UniqueIdentifier>{6581bcb6-fd34-4783-85ee-8229cc1c5013}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="ForwardBranching.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="GeomUtils.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="Object.cpp">
-      <Filter>Quelldateien</Filter>
-    </ClCompile>
-    <ClCompile Include="ObjectGroup.cpp">
       <Filter>Quelldateien</Filter>
     </ClCompile>
     <ClCompile Include="ObjectCircle.cpp">
@@ -45,23 +48,23 @@
     <ClCompile Include="ObjectCube.cpp">
       <Filter>Quelldateien\Geometries</Filter>
     </ClCompile>
+    <ClCompile Include="Object.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
     <ClCompile Include="InputData.cpp">
-      <Filter>Quelldateien</Filter>
+      <Filter>Quelldateien\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjectGroup.cpp">
+      <Filter>Quelldateien\Geometries</Filter>
+    </ClCompile>
+    <ClCompile Include="GeomUtils.cpp">
+      <Filter>Quelldateien\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderUtils.cpp">
+      <Filter>Quelldateien\Utils</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="Object.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="GeomUtils.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="TemplateObjects.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
-    <ClInclude Include="ObjectGroup.h">
-      <Filter>Headerdateien</Filter>
-    </ClInclude>
     <ClInclude Include="ObjectCircle.h">
       <Filter>Headerdateien\Geometries</Filter>
     </ClInclude>
@@ -74,8 +77,23 @@
     <ClInclude Include="ObjectCube.h">
       <Filter>Headerdateien\Geometries</Filter>
     </ClInclude>
+    <ClInclude Include="Object.h">
+      <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
     <ClInclude Include="InputData.h">
-      <Filter>Headerdateien</Filter>
+      <Filter>Headerdateien\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="TemplateObjects.h">
+      <Filter>Headerdateien\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjectGroup.h">
+      <Filter>Headerdateien\Geometries</Filter>
+    </ClInclude>
+    <ClInclude Include="GeomUtils.h">
+      <Filter>Headerdateien\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderUtils.h">
+      <Filter>Headerdateien\Utils</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

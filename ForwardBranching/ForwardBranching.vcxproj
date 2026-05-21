@@ -148,6 +148,7 @@
     <ClCompile Include="ObjectSphere.cpp" />
     <ClCompile Include="ObjectSquare.cpp" />
     <ClCompile Include="ForwardBranching.cpp" />
+    <ClCompile Include="RenderUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="GeomUtils.h" />
@@ -158,6 +159,7 @@
     <ClInclude Include="ObjectGroup.h" />
     <ClInclude Include="ObjectSphere.h" />
     <ClInclude Include="ObjectSquare.h" />
+    <ClInclude Include="RenderUtils.h" />
     <ClInclude Include="TemplateObjects.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
