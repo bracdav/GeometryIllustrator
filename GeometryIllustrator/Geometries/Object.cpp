@@ -1,5 +1,5 @@
 #include "Object.h"
-#include "TemplateObjects.h"
+#include "../Common/TemplateObjects.h"
 
 #include "ObjectSquare.h"
 #include "ObjectCube.h"
