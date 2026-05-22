@@ -1,6 +1,6 @@
 #pragma once
 #include "Object.h"
-#include "TemplateObjects.h"
+#include "../Common/TemplateObjects.h"
 
 
 class ObjectSphere : public Object

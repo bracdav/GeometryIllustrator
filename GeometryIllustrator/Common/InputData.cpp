@@ -1,9 +1,9 @@
 #include "InputData.h"
-#include "ObjectSquare.h"
-#include "ObjectCube.h"
+#include "../Geometries/ObjectSquare.h"
+#include "../Geometries/ObjectCube.h"
 
-#include "ObjectCircle.h"
-#include "ObjectSphere.h"
+#include "../Geometries/ObjectCircle.h"
+#include "../Geometries/ObjectSphere.h"
 
 #include <iostream>
 #include <string>

@@ -1,10 +1,10 @@
 // ForwardBranching.cpp
 #include <iostream>
 #include <memory>
-#include "Object.h"
-#include "GeomUtils.h"
-#include "TemplateObjects.h"
-#include "InputData.h"
+#include "Geometries/Object.h"
+#include "Utils/GeomUtils.h"
+#include "Common/TemplateObjects.h"
+#include "Common/InputData.h"
 
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>

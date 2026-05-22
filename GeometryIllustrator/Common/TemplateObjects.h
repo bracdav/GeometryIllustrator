@@ -1,8 +1,8 @@
 #pragma once
 #include <memory>
 #include <vector>
-#include "GeomUtils.h"
-#include "Object.h"
+#include "../Utils/GeomUtils.h"
+#include "../Geometries/Object.h"
 
 struct DataObject
 {

@@ -1,20 +1,20 @@
 #pragma once
 #include "Object.h"
-#include "TemplateObjects.h"
+#include "../Common/TemplateObjects.h"
 
-
-class ObjectCircle : public Object
+class ObjectCube : public Object
 {
 public:
-	ObjectCircle(DataCircle const& d) :data(d) {}
+	ObjectCube(DataCube const& d) : data(d) {}
 
 	void CalculateGeometryEntities() override;
 	std::string CreateReport() override;
 
 private:
-	DataCircle data;
+	DataCube data;
 
 	double circumference = 0.0;
 	double area = 0.0;
-
+	double volume = 0.0;
 };
+
