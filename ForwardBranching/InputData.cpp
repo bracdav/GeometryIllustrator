@@ -5,6 +5,9 @@
 #include "ObjectCircle.h"
 #include "ObjectSphere.h"
 
+#include <iostream>
+#include <string>
+
 InputData::InputData() 
 {
     DataSquare sq;
@@ -19,6 +22,8 @@ InputData::InputData()
 
     DataCircle ci;
     ci.diameter = 5.0;
+    ci.direction = { 1.0, 1.0, 1.0 };
+    ci.normalizeInputDirection();
     ci.offset = { 0.0, 0.0, 0.0 };
     auto circleComponent = std::make_shared<ObjectCircle>(ci);
 

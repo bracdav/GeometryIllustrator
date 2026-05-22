@@ -31,6 +31,12 @@
     <Filter Include="Quelldateien\Utils">
       <UniqueIdentifier>{6581bcb6-fd34-4783-85ee-8229cc1c5013}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Headerdateien\Renderers">
+      <UniqueIdentifier>{8422f1dd-4495-4900-8fb0-f6612564ae18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Quelldateien\Renderers">
+      <UniqueIdentifier>{ffe36a68-a5f8-4013-b3a6-73108124fc2c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="ForwardBranching.cpp">
@@ -63,6 +69,12 @@
     <ClCompile Include="RenderUtils.cpp">
       <Filter>Quelldateien\Utils</Filter>
     </ClCompile>
+    <ClCompile Include="RenderObject.cpp">
+      <Filter>Quelldateien\Renderers</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderObjectCircle.cpp">
+      <Filter>Quelldateien\Renderers</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ObjectCircle.h">
@@ -94,6 +106,12 @@
     </ClInclude>
     <ClInclude Include="RenderUtils.h">
       <Filter>Headerdateien\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderObject.h">
+      <Filter>Headerdateien\Renderers</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderObjectCircle.h">
+      <Filter>Headerdateien\Renderers</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

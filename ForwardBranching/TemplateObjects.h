@@ -8,6 +8,12 @@ struct DataObject
 {
 	static Point3D viewOrigin;
 	static Point3D viewDirection;
+	Point3D direction;
+
+	void normalizeInputDirection()
+	{
+		direction = GeomUtils::normalizePoint3D(direction);
+	}
 };
 
 struct DataCircle :DataObject

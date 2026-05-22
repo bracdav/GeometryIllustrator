@@ -9,5 +9,7 @@ struct Point3D
 
 class GeomUtils
 {
+public:
+	static Point3D normalizePoint3D(Point3D const& vector);
 };
 

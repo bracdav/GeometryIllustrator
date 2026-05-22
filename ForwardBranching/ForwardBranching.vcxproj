@@ -148,6 +148,8 @@
     <ClCompile Include="ObjectSphere.cpp" />
     <ClCompile Include="ObjectSquare.cpp" />
     <ClCompile Include="ForwardBranching.cpp" />
+    <ClCompile Include="RenderObject.cpp" />
+    <ClCompile Include="RenderObjectCircle.cpp" />
     <ClCompile Include="RenderUtils.cpp" />
   </ItemGroup>
   <ItemGroup>
@@ -159,6 +161,8 @@
     <ClInclude Include="ObjectGroup.h" />
     <ClInclude Include="ObjectSphere.h" />
     <ClInclude Include="ObjectSquare.h" />
+    <ClInclude Include="RenderObject.h" />
+    <ClInclude Include="RenderObjectCircle.h" />
     <ClInclude Include="RenderUtils.h" />
     <ClInclude Include="TemplateObjects.h" />
   </ItemGroup>

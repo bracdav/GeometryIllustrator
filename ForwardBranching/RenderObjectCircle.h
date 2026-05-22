@@ -2,7 +2,7 @@
 #include "RenderObject.h"
 
 
-class RenderObjectCircle : RenderObject
+class RenderObjectCircle : public RenderObject
 {
 };
 
